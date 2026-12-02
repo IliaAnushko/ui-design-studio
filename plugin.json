@@ -1,0 +1,11 @@
+{
+  "name": "ui-design-studio",
+  "displayName": "UI/UX Design Studio",
+  "version": "1.3.0",
+  "description": "High-agency React + Motion + Tailwind UI bundle combining ui-ux-pro-max tokens, design-taste-frontend anti-slop architecture, Emil Kowalski's emil-design-eng & animate widget physics, bundled token-native Motion Primitives templates, and spatial Liquid Glass.",
+  "suggestedPrompts": [
+    "Спроектируй сайт или дашборд на React + Tailwind + Motion Primitives строго в 3 этапа (9/7/3)",
+    "Собери интерактивный виджет по правилам emil-design-eng и компонентам Motion Primitives без ИИ-слопа",
+    "Сделай редизайн существующей страницы без изменения логики, форм и SEO-заголовков H1"
+  ]
+}
