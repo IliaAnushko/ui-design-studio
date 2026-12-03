@@ -56,15 +56,22 @@
 
 ---
 
-## Этап 3: Виджеты, физика и стекло (`emil-design-eng` + `animate` + `Motion Primitives` + `antigravity-design-expert`)
-1. **Инженерия интерактивных виджетов (`emil-design-eng` + `animate`):**
-   - **Гейт частоты:** действия, повторяемые 100+ раз в день (клавиатурные шорткаты, command palette), **не анимируются**.
+## Этап 3: Виджеты, физика, звук и стекло (`emil-design-eng` + `animate` + `Motion Primitives` + `antigravity-design-expert`)
+
+### Обязательный стоп-опрос перед Этапом 3
+После утверждения дизайн-системы и компоновки (но **ДО начала написания кода виджетов и анимаций**, за исключением мелких точечных правок отступов/текста) остановись и спроси пользователя по двум пунктам:
+1. **UI-звуки (`Openverse`):** добавить ли в интерфейс деликатные звуки (клик, переключение, подтверждение) через `scripts/openverse_audio.py` (см. [openverse-audio.md](file:///C:/Users/KK11/.gemini/config/plugins/ui-design-studio/skills/emil-design-eng/references/openverse-audio.md)) — со скачиванием `.mp3` в `public/audio/`, проверкой лицензии (`cc0`/`pdm`/`by`) и обязательной кнопкой вкл/выкл звука (`SoundToggle`)?
+2. **Библиотека виджетов (`DesignBookmark Motion`):** поискать ли подходящие микро-виджеты в каталоге `designbookmark.com/motion` через `scripts/designbookmark_motion.py` (см. [designbookmark-motion.md](file:///C:/Users/KK11/.gemini/config/plugins/ui-design-studio/skills/emil-design-eng/references/designbookmark-motion.md)) с последующей адаптацией бесплатных паттернов под стек проекта и `tokens.css`?
+
+1. **Инженерия интерактивных виджетов и аудио (`emil-design-eng` + `animate`):**
+   - **Гейт частоты:** действия, повторяемые 100+ раз в день (клавиатурные шорткаты, command palette), **не анимируются**. Если пользователь выбрал UI-звуки, озвучивай **только** редкие осознанные триггеры (`click`, `toggle`, `confirm`, громкость `0.15–0.28`), **никогда** не ставь звук на hover, скролл или ввод каждого символа, и обязательно добавляй переключатель `SoundToggle` (`hooks/useSoundEffect.ts`).
    - **Тайминги и кривые:** UI-анимации `< 300ms` (нажатие `100–160ms`, поповеры `125–200ms`, селекты `150–250ms`, модалки/дроверы до `500ms`). Закрытие быстрее открытия. **Никакого `ease-in`** для UI — только `--ease-out` или пружины.
    - **Никакого `scale(0)`:** входы начинаются минимум с `scale(0.95) + opacity: 0`. Поповеры и меню раскрываются из триггера (`transform-origin: var(--transform-origin)`), модалки — из центра. Повторный ховер по соседним тултипам без задержки.
    - **Прерываемость и свойства:** только `transform`, `opacity` и `clip-path`; никаких `@keyframes` для быстро триггерящихся тостов/переключателей (используй CSS transitions или пружины Motion); тактильный отклик нажатия `:active { transform: scale(0.97); }`; при неустойчивом кроссфейде используй лёгкий `filter: blur(2px)`.
    - **Доступность:** `@media (hover: hover) and (pointer: fine)` для hover-анимаций и мягкий opacity-режим при `prefers-reduced-motion: reduce` (`<MotionConfig reducedMotion="user">` / `useReducedMotion()`).
-2. **Ориентир на библиотеку `Motion Primitives` (`https://motion-primitives.com`):**
-   - Для React + Motion + Tailwind используй готовые локальные шаблоны из [templates/](file:///C:/Users/KK11/.gemini/config/plugins/ui-design-studio/skills/emil-design-eng/templates/) через скрипт `scripts/add_template.py` (см. [motion-primitives.md](file:///C:/Users/KK11/.gemini/config/plugins/ui-design-studio/skills/emil-design-eng/references/motion-primitives.md)): `AnimatedBackground`, `TransitionPanel`, `MorphingPopover`, `MorphingDialog`, `SlidingNumber`, `TextMorph`, `Disclosure`, `ToolbarExpandable`, `Tilt` + `useClickOutside.tsx` — они уже очищены от дефолтных серых цветов, переведены на переменные `MASTER.md` / `tokens.css` и уважают `reducedMotion="user"`. Для редких компонентов вне локального набора подключай реестр вручную и обязательно перекрашивай под токены.
+2. **Ориентир на библиотеки `Motion Primitives` и `DesignBookmark Motion`:**
+   - Для React + Motion + Tailwind используй готовые локальные шаблоны из [templates/](file:///C:/Users/KK11/.gemini/config/plugins/ui-design-studio/skills/emil-design-eng/templates/) через скрипт `scripts/add_template.py` (см. [motion-primitives.md](file:///C:/Users/KK11/.gemini/config/plugins/ui-design-studio/skills/emil-design-eng/references/motion-primitives.md)): `AnimatedBackground`, `TransitionPanel`, `MorphingPopover`, `MorphingDialog`, `SlidingNumber`, `TextMorph`, `Disclosure`, `ToolbarExpandable`, `Tilt`, `SoundToggle` + `useClickOutside.tsx` / `useSoundEffect.ts` — они уже очищены от дефолтных серых цветов, переведены на переменные `MASTER.md` / `tokens.css` и уважают `reducedMotion="user"`.
+   - Если пользователь подтвердил поиск в `designbookmark.com/motion`, сначала ищи оффлайн через `scripts/designbookmark_motion.py search`, затем выгружай бесплатные страницы (`/motion/<slug>`) через `fetch` (не пытаясь обходить `PRO`-ограничения) и портируй механику строго на `tokens.css` и правила `AGENTS.md`. Для редких компонентов вне локального набора подключай реестр вручную и обязательно перекрашивай под токены.
 3. **Пространственное стекло и защита логики (`antigravity-design-expert`):**
    - На фокусных панелях применяй Liquid Glass (`backdrop-filter: blur`, `1px` тонкий бордер, внутренний верхний блик `inset 0 1px 0 rgba(255,255,255,0.1)` или светлый блик на светлом стекле), фон-тонированные тени и фиксированный `pointer-events: none` микро-шум фона.
    - **При редизайне существующих страниц КАТЕГОРИЧЕСКИ ЗАПРЕЩЕНО ломать или удалять формы, кнопки, инпуты, обработчики событий, роутинг и SEO-заголовки `H1`.**
@@ -74,5 +81,6 @@
 ## Чек-лист самопроверки перед сдачей
 - [ ] Цвета, поверхности, бордеры, радиусы и шрифты взяты из `MASTER.md` / `tokens.css` (сгенерированных или импортированных из проекта/Figma); `Inter`, `#000000`, неон и emoji отсутствуют.
 - [ ] Нет 3 одинаковых карточек в ряд, центрированного Hero, лишних коробок, градиентного H1, нумерованных `01 / ...` префиксов, ярлыков над виджетами и тех-мусора в футере.
-- [ ] Виджеты опираются на `Motion Primitives` / `emil-design-eng`: есть `:active { scale(0.97) }`, нет `scale(0)` и `ease-in`, кривые из `--ease-out` / `spring`, учтены `prefers-reduced-motion` и `(hover: hover) and (pointer: fine)`.
+- [ ] Виджеты опираются на `Motion Primitives` / `DesignBookmark Motion` / `emil-design-eng`: есть `:active { scale(0.97) }`, нет `scale(0)` и `ease-in`, кривые из `--ease-out` / `spring`, учтены `prefers-reduced-motion` и `(hover: hover) and (pointer: fine)`.
+- [ ] Если перед Этапом 3 подключены UI-звуки (Openverse): файлы скачаны локально в `public/audio/`, учтена лицензия (`CC0`/`CC-BY`), звуки срабатывают только на редких действиях (не на hover), и в интерфейсе есть переключатель `SoundToggle`.
 - [ ] На фокусных панелях есть светотеневая иерархия и верхний блик; весь функционал работает без горизонтального скролла на мобильных.

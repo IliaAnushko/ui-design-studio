@@ -1,0 +1,889 @@
+{
+  "source": "https://designbookmark.com/motion",
+  "total": 97,
+  "free_count": 74,
+  "pro_count": 23,
+  "categories": [
+    "Buttons",
+    "Inputs",
+    "Navigation",
+    "Cards",
+    "AI",
+    "Text"
+  ],
+  "items": [
+    {
+      "position": 1,
+      "name": "QR scan",
+      "slug": "qr-scan",
+      "url": "https://designbookmark.com/motion/qr-scan",
+      "tier": "pro",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 2,
+      "name": "Gravity type",
+      "slug": "gravity-type",
+      "url": "https://designbookmark.com/motion/gravity-type",
+      "tier": "pro",
+      "category": "Text",
+      "has_detail_page": true
+    },
+    {
+      "position": 3,
+      "name": "Squash zip",
+      "slug": "squash-zip",
+      "url": "https://designbookmark.com/motion/squash-zip",
+      "tier": "pro",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 4,
+      "name": "Liquid type",
+      "slug": "liquid-type",
+      "url": "https://designbookmark.com/motion/liquid-type",
+      "tier": "pro",
+      "category": "Text",
+      "has_detail_page": true
+    },
+    {
+      "position": 5,
+      "name": "Date range",
+      "slug": "date-range",
+      "url": "https://designbookmark.com/motion/date-range",
+      "tier": "pro",
+      "category": "Inputs",
+      "has_detail_page": true
+    },
+    {
+      "position": 6,
+      "name": "Text helix",
+      "slug": "text-helix",
+      "url": "https://designbookmark.com/motion/text-helix",
+      "tier": "pro",
+      "category": "Text",
+      "has_detail_page": true
+    },
+    {
+      "position": 7,
+      "name": "Dust delete",
+      "slug": "dust-delete",
+      "url": "https://designbookmark.com/motion/dust-delete",
+      "tier": "pro",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 8,
+      "name": "Lens paragraph",
+      "slug": "lens-paragraph",
+      "url": "https://designbookmark.com/motion/lens-paragraph",
+      "tier": "free",
+      "category": "Text",
+      "has_detail_page": true
+    },
+    {
+      "position": 9,
+      "name": "Thinking sphere",
+      "slug": "thinking-sphere",
+      "url": "https://designbookmark.com/motion/thinking-sphere",
+      "tier": "pro",
+      "category": "AI",
+      "has_detail_page": true
+    },
+    {
+      "position": 10,
+      "name": "Odometer",
+      "slug": "odometer",
+      "url": "https://designbookmark.com/motion/odometer",
+      "tier": "free",
+      "category": "Text",
+      "has_detail_page": true
+    },
+    {
+      "position": 11,
+      "name": "Cookie bite",
+      "slug": "cookie-bite",
+      "url": "https://designbookmark.com/motion/cookie-bite",
+      "tier": "pro",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 12,
+      "name": "Storage meter",
+      "slug": "storage-meter",
+      "url": "https://designbookmark.com/motion/storage-meter",
+      "tier": "pro",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 13,
+      "name": "Mention picker",
+      "slug": "mention-picker",
+      "url": "https://designbookmark.com/motion/mention-picker",
+      "tier": "pro",
+      "category": "Inputs",
+      "has_detail_page": true
+    },
+    {
+      "position": 14,
+      "name": "Invite people",
+      "slug": "invite-people",
+      "url": "https://designbookmark.com/motion/invite-people",
+      "tier": "pro",
+      "category": "Inputs",
+      "has_detail_page": true
+    },
+    {
+      "position": 15,
+      "name": "Focus mode",
+      "slug": "focus-mode",
+      "url": "https://designbookmark.com/motion/focus-mode",
+      "tier": "pro",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 16,
+      "name": "Plan switch",
+      "slug": "plan-switch",
+      "url": "https://designbookmark.com/motion/plan-switch",
+      "tier": "pro",
+      "category": "Inputs",
+      "has_detail_page": true
+    },
+    {
+      "position": 17,
+      "name": "Letter limit",
+      "slug": "letter-limit",
+      "url": "https://designbookmark.com/motion/letter-limit",
+      "tier": "pro",
+      "category": "Text",
+      "has_detail_page": true
+    },
+    {
+      "position": 18,
+      "name": "Pull cord",
+      "slug": "pull-cord",
+      "url": "https://designbookmark.com/motion/pull-cord",
+      "tier": "pro",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 19,
+      "name": "Morph tooltip",
+      "slug": "morph-tooltip",
+      "url": "https://designbookmark.com/motion/morph-tooltip",
+      "tier": "pro",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 20,
+      "name": "Spring dropdown",
+      "slug": "spring-dropdown",
+      "url": "https://designbookmark.com/motion/spring-dropdown",
+      "tier": "pro",
+      "category": "Inputs",
+      "has_detail_page": true
+    },
+    {
+      "position": 21,
+      "name": "File drop",
+      "slug": "file-drop",
+      "url": "https://designbookmark.com/motion/file-drop",
+      "tier": "pro",
+      "category": "Inputs",
+      "has_detail_page": true
+    },
+    {
+      "position": 22,
+      "name": "Command button",
+      "slug": "db-command-button",
+      "url": "https://designbookmark.com/motion#db-command-button",
+      "tier": "free",
+      "category": "Buttons",
+      "has_detail_page": false
+    },
+    {
+      "position": 23,
+      "name": "Morph island",
+      "slug": "morph-island",
+      "url": "https://designbookmark.com/motion/morph-island",
+      "tier": "pro",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 24,
+      "name": "Goo menu",
+      "slug": "goo-menu",
+      "url": "https://designbookmark.com/motion/goo-menu",
+      "tier": "free",
+      "category": "Navigation",
+      "has_detail_page": true
+    },
+    {
+      "position": 25,
+      "name": "Jelly slider",
+      "slug": "jelly-slider",
+      "url": "https://designbookmark.com/motion/jelly-slider",
+      "tier": "free",
+      "category": "Inputs",
+      "has_detail_page": true
+    },
+    {
+      "position": 26,
+      "name": "Hold to publish",
+      "slug": "hold-button",
+      "url": "https://designbookmark.com/motion/hold-button",
+      "tier": "free",
+      "category": "Buttons",
+      "has_detail_page": true
+    },
+    {
+      "position": 27,
+      "name": "Swipe deck",
+      "slug": "swipe-deck",
+      "url": "https://designbookmark.com/motion/swipe-deck",
+      "tier": "free",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 28,
+      "name": "Springy input",
+      "slug": "springy-input",
+      "url": "https://designbookmark.com/motion/springy-input",
+      "tier": "free",
+      "category": "Inputs",
+      "has_detail_page": true
+    },
+    {
+      "position": 29,
+      "name": "Rubber dock",
+      "slug": "rubber-dock",
+      "url": "https://designbookmark.com/motion/rubber-dock",
+      "tier": "free",
+      "category": "Navigation",
+      "has_detail_page": true
+    },
+    {
+      "position": 30,
+      "name": "Parallax ticket",
+      "slug": "parallax-ticket",
+      "url": "https://designbookmark.com/motion/parallax-ticket",
+      "tier": "free",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 31,
+      "name": "Glass lens",
+      "slug": "glass-lens",
+      "url": "https://designbookmark.com/motion/glass-lens",
+      "tier": "pro",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 32,
+      "name": "Pull to refresh",
+      "slug": "pull-refresh",
+      "url": "https://designbookmark.com/motion/pull-refresh",
+      "tier": "free",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 33,
+      "name": "Word roll",
+      "slug": "word-roll",
+      "url": "https://designbookmark.com/motion/word-roll",
+      "tier": "free",
+      "category": "Text",
+      "has_detail_page": true
+    },
+    {
+      "position": 34,
+      "name": "Weight wave",
+      "slug": "weight-wave",
+      "url": "https://designbookmark.com/motion/weight-wave",
+      "tier": "free",
+      "category": "Text",
+      "has_detail_page": true
+    },
+    {
+      "position": 35,
+      "name": "Goo morph",
+      "slug": "goo-morph",
+      "url": "https://designbookmark.com/motion/goo-morph",
+      "tier": "free",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 36,
+      "name": "Scramble text",
+      "slug": "scramble-text",
+      "url": "https://designbookmark.com/motion/scramble-text",
+      "tier": "free",
+      "category": "Text",
+      "has_detail_page": true
+    },
+    {
+      "position": 37,
+      "name": "Read along",
+      "slug": "read-along",
+      "url": "https://designbookmark.com/motion/read-along",
+      "tier": "free",
+      "category": "Text",
+      "has_detail_page": true
+    },
+    {
+      "position": 38,
+      "name": "Roll links",
+      "slug": "roll-links",
+      "url": "https://designbookmark.com/motion/roll-links",
+      "tier": "free",
+      "category": "Navigation",
+      "has_detail_page": true
+    },
+    {
+      "position": 39,
+      "name": "Prompt box",
+      "slug": "prompt-box",
+      "url": "https://designbookmark.com/motion/prompt-box",
+      "tier": "free",
+      "category": "AI",
+      "has_detail_page": true
+    },
+    {
+      "position": 40,
+      "name": "Streaming reply",
+      "slug": "streaming-reply",
+      "url": "https://designbookmark.com/motion/streaming-reply",
+      "tier": "free",
+      "category": "AI",
+      "has_detail_page": true
+    },
+    {
+      "position": 41,
+      "name": "Ghost suggestion",
+      "slug": "ghost-suggestion",
+      "url": "https://designbookmark.com/motion/ghost-suggestion",
+      "tier": "free",
+      "category": "AI",
+      "has_detail_page": true
+    },
+    {
+      "position": 42,
+      "name": "Goo thinking",
+      "slug": "goo-thinking",
+      "url": "https://designbookmark.com/motion/goo-thinking",
+      "tier": "pro",
+      "category": "AI",
+      "has_detail_page": true
+    },
+    {
+      "position": 43,
+      "name": "Expand card",
+      "slug": "expand-card",
+      "url": "https://designbookmark.com/motion/expand-card",
+      "tier": "free",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 44,
+      "name": "Fan cards",
+      "slug": "fan-cards",
+      "url": "https://designbookmark.com/motion/fan-cards",
+      "tier": "free",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 45,
+      "name": "Stat card",
+      "slug": "stat-card",
+      "url": "https://designbookmark.com/motion/stat-card",
+      "tier": "free",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 46,
+      "name": "Profile card",
+      "slug": "profile-card",
+      "url": "https://designbookmark.com/motion/profile-card",
+      "tier": "free",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 47,
+      "name": "Magnetic button",
+      "slug": "magnetic-button",
+      "url": "https://designbookmark.com/motion/magnetic-button",
+      "tier": "free",
+      "category": "Buttons",
+      "has_detail_page": true
+    },
+    {
+      "position": 48,
+      "name": "Loading to success",
+      "slug": "loading-success",
+      "url": "https://designbookmark.com/motion/loading-success",
+      "tier": "free",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 49,
+      "name": "Copy button",
+      "slug": "copy-button",
+      "url": "https://designbookmark.com/motion/copy-button",
+      "tier": "free",
+      "category": "Buttons",
+      "has_detail_page": true
+    },
+    {
+      "position": 50,
+      "name": "Like burst",
+      "slug": "like-burst",
+      "url": "https://designbookmark.com/motion/like-burst",
+      "tier": "free",
+      "category": "Buttons",
+      "has_detail_page": true
+    },
+    {
+      "position": 51,
+      "name": "Tab pill",
+      "slug": "tab-pill",
+      "url": "https://designbookmark.com/motion/tab-pill",
+      "tier": "free",
+      "category": "Navigation",
+      "has_detail_page": true
+    },
+    {
+      "position": 52,
+      "name": "Bottom bar",
+      "slug": "bottom-bar",
+      "url": "https://designbookmark.com/motion/bottom-bar",
+      "tier": "free",
+      "category": "Navigation",
+      "has_detail_page": true
+    },
+    {
+      "position": 53,
+      "name": "Dynamic menu",
+      "slug": "dynamic-menu",
+      "url": "https://designbookmark.com/motion/dynamic-menu",
+      "tier": "free",
+      "category": "Navigation",
+      "has_detail_page": true
+    },
+    {
+      "position": 54,
+      "name": "Segmented control",
+      "slug": "segmented-control",
+      "url": "https://designbookmark.com/motion/segmented-control",
+      "tier": "free",
+      "category": "Navigation",
+      "has_detail_page": true
+    },
+    {
+      "position": 55,
+      "name": "Sidebar collapse",
+      "slug": "sidebar-collapse",
+      "url": "https://designbookmark.com/motion/sidebar-collapse",
+      "tier": "free",
+      "category": "Navigation",
+      "has_detail_page": true
+    },
+    {
+      "position": 56,
+      "name": "Pagination dots",
+      "slug": "pagination-dots",
+      "url": "https://designbookmark.com/motion/pagination-dots",
+      "tier": "free",
+      "category": "Navigation",
+      "has_detail_page": true
+    },
+    {
+      "position": 57,
+      "name": "Command palette",
+      "slug": "command-palette",
+      "url": "https://designbookmark.com/motion/command-palette",
+      "tier": "pro",
+      "category": "Navigation",
+      "has_detail_page": true
+    },
+    {
+      "position": 58,
+      "name": "Step progress",
+      "slug": "step-progress",
+      "url": "https://designbookmark.com/motion/step-progress",
+      "tier": "free",
+      "category": "Navigation",
+      "has_detail_page": true
+    },
+    {
+      "position": 59,
+      "name": "OTP code",
+      "slug": "otp-code",
+      "url": "https://designbookmark.com/motion/otp-code",
+      "tier": "free",
+      "category": "Inputs",
+      "has_detail_page": true
+    },
+    {
+      "position": 60,
+      "name": "Toggle switch",
+      "slug": "toggle-switch",
+      "url": "https://designbookmark.com/motion/toggle-switch",
+      "tier": "free",
+      "category": "Inputs",
+      "has_detail_page": true
+    },
+    {
+      "position": 61,
+      "name": "Star rating",
+      "slug": "star-rating",
+      "url": "https://designbookmark.com/motion/star-rating",
+      "tier": "free",
+      "category": "Cards",
+      "has_detail_page": true
+    },
+    {
+      "position": 62,
+      "name": "Tag input",
+      "slug": "tag-input",
+      "url": "https://designbookmark.com/motion/tag-input",
+      "tier": "free",
+      "category": "Inputs",
+      "has_detail_page": true
+    },
+    {
+      "position": 63,
+      "name": "Number stepper",
+      "slug": "number-stepper",
+      "url": "https://designbookmark.com/motion/number-stepper",
+      "tier": "free",
+      "category": "Inputs",
+      "has_detail_page": true
+    },
+    {
+      "position": 64,
+      "name": "Range slider",
+      "slug": "range-slider",
+      "url": "https://designbookmark.com/motion/range-slider",
+      "tier": "free",
+      "category": "Inputs",
+      "has_detail_page": true
+    },
+    {
+      "position": 65,
+      "name": "Password strength",
+      "slug": "password-strength",
+      "url": "https://designbookmark.com/motion/password-strength",
+      "tier": "free",
+      "category": "Inputs",
+      "has_detail_page": true
+    },
+    {
+      "position": 66,
+      "name": "Checkbox list",
+      "slug": "checkbox-list",
+      "url": "https://designbookmark.com/motion/checkbox-list",
+      "tier": "free",
+      "category": "Inputs",
+      "has_detail_page": true
+    },
+    {
+      "position": 67,
+      "name": "Detent dial",
+      "slug": "detent-dial",
+      "url": "https://designbookmark.com/motion#detent-dial",
+      "tier": "free",
+      "category": "Inputs",
+      "has_detail_page": false
+    },
+    {
+      "position": 68,
+      "name": "Siri orb",
+      "slug": "siri-orb",
+      "url": "https://designbookmark.com/motion#siri-orb",
+      "tier": "free",
+      "category": "AI",
+      "has_detail_page": false
+    },
+    {
+      "position": 69,
+      "name": "Agent steps",
+      "slug": "ai-loading",
+      "url": "https://designbookmark.com/motion#ai-loading",
+      "tier": "free",
+      "category": "AI",
+      "has_detail_page": false
+    },
+    {
+      "position": 70,
+      "name": "Hold button",
+      "slug": "hold-button",
+      "url": "https://designbookmark.com/motion#hold-button",
+      "tier": "free",
+      "category": "Buttons",
+      "has_detail_page": false
+    },
+    {
+      "position": 71,
+      "name": "Exposure slider",
+      "slug": "exposure-slider",
+      "url": "https://designbookmark.com/motion#exposure-slider",
+      "tier": "free",
+      "category": "Inputs",
+      "has_detail_page": false
+    },
+    {
+      "position": 72,
+      "name": "Boarding pass",
+      "slug": "boarding-pass",
+      "url": "https://designbookmark.com/motion#boarding-pass",
+      "tier": "free",
+      "category": "Cards",
+      "has_detail_page": false
+    },
+    {
+      "position": 73,
+      "name": "Marker text",
+      "slug": "marker-text",
+      "url": "https://designbookmark.com/motion#marker-text",
+      "tier": "free",
+      "category": "Text",
+      "has_detail_page": false
+    },
+    {
+      "position": 74,
+      "name": "Smooth tab",
+      "slug": "smooth-tab",
+      "url": "https://designbookmark.com/motion#smooth-tab",
+      "tier": "free",
+      "category": "Navigation",
+      "has_detail_page": false
+    },
+    {
+      "position": 75,
+      "name": "Unlock Face ID",
+      "slug": "unlock-face-id",
+      "url": "https://designbookmark.com/motion#unlock-face-id",
+      "tier": "free",
+      "category": "Buttons",
+      "has_detail_page": false
+    },
+    {
+      "position": 76,
+      "name": "Slide to confirm",
+      "slug": "slide-to-confirm",
+      "url": "https://designbookmark.com/motion#slide-to-confirm",
+      "tier": "free",
+      "category": "Buttons",
+      "has_detail_page": false
+    },
+    {
+      "position": 77,
+      "name": "Notification stack",
+      "slug": "notification-stack",
+      "url": "https://designbookmark.com/motion#notification-stack",
+      "tier": "free",
+      "category": "Cards",
+      "has_detail_page": false
+    },
+    {
+      "position": 78,
+      "name": "Wheel picker",
+      "slug": "wheel-picker",
+      "url": "https://designbookmark.com/motion#wheel-picker",
+      "tier": "free",
+      "category": "Inputs",
+      "has_detail_page": false
+    },
+    {
+      "position": 79,
+      "name": "Dynamic text",
+      "slug": "dynamic-text",
+      "url": "https://designbookmark.com/motion#dynamic-text",
+      "tier": "free",
+      "category": "Text",
+      "has_detail_page": false
+    },
+    {
+      "position": 80,
+      "name": "Voice input",
+      "slug": "ai-voice",
+      "url": "https://designbookmark.com/motion#ai-voice",
+      "tier": "free",
+      "category": "AI",
+      "has_detail_page": false
+    },
+    {
+      "position": 81,
+      "name": "Tool approval",
+      "slug": "ai-tool-approval",
+      "url": "https://designbookmark.com/motion#ai-tool-approval",
+      "tier": "free",
+      "category": "AI",
+      "has_detail_page": false
+    },
+    {
+      "position": 82,
+      "name": "Toolbar",
+      "slug": "toolbar",
+      "url": "https://designbookmark.com/motion#toolbar",
+      "tier": "free",
+      "category": "Navigation",
+      "has_detail_page": false
+    },
+    {
+      "position": 83,
+      "name": "Scrubber",
+      "slug": "scrubber",
+      "url": "https://designbookmark.com/motion#scrubber",
+      "tier": "free",
+      "category": "Inputs",
+      "has_detail_page": false
+    },
+    {
+      "position": 84,
+      "name": "Cart button",
+      "slug": "cart-button",
+      "url": "https://designbookmark.com/motion#cart-button",
+      "tier": "free",
+      "category": "Buttons",
+      "has_detail_page": false
+    },
+    {
+      "position": 85,
+      "name": "Page flip",
+      "slug": "page-flip",
+      "url": "https://designbookmark.com/motion#page-flip",
+      "tier": "free",
+      "category": "Cards",
+      "has_detail_page": false
+    },
+    {
+      "position": 86,
+      "name": "Signature pad",
+      "slug": "signature-pad",
+      "url": "https://designbookmark.com/motion#signature-pad",
+      "tier": "free",
+      "category": "Inputs",
+      "has_detail_page": false
+    },
+    {
+      "position": 87,
+      "name": "Undo button",
+      "slug": "undo-button",
+      "url": "https://designbookmark.com/motion#undo-button",
+      "tier": "free",
+      "category": "Buttons",
+      "has_detail_page": false
+    },
+    {
+      "position": 88,
+      "name": "Card field",
+      "slug": "card-field",
+      "url": "https://designbookmark.com/motion#card-field",
+      "tier": "free",
+      "category": "Inputs",
+      "has_detail_page": false
+    },
+    {
+      "position": 89,
+      "name": "Stack panel",
+      "slug": "stack-panel",
+      "url": "https://designbookmark.com/motion#stack-panel",
+      "tier": "free",
+      "category": "Cards",
+      "has_detail_page": false
+    },
+    {
+      "position": 90,
+      "name": "Typewriter",
+      "slug": "type-writer",
+      "url": "https://designbookmark.com/motion#type-writer",
+      "tier": "free",
+      "category": "Text",
+      "has_detail_page": false
+    },
+    {
+      "position": 91,
+      "name": "Thinking text",
+      "slug": "ai-text-loading",
+      "url": "https://designbookmark.com/motion#ai-text-loading",
+      "tier": "free",
+      "category": "AI",
+      "has_detail_page": false
+    },
+    {
+      "position": 92,
+      "name": "Glass player",
+      "slug": "liquid-glass-card",
+      "url": "https://designbookmark.com/motion#liquid-glass-card",
+      "tier": "free",
+      "category": "Cards",
+      "has_detail_page": false
+    },
+    {
+      "position": 93,
+      "name": "Bell button",
+      "slug": "bell-button",
+      "url": "https://designbookmark.com/motion#bell-button",
+      "tier": "free",
+      "category": "Buttons",
+      "has_detail_page": false
+    },
+    {
+      "position": 94,
+      "name": "Morph popover",
+      "slug": "morph-popover",
+      "url": "https://designbookmark.com/motion#morph-popover",
+      "tier": "free",
+      "category": "Cards",
+      "has_detail_page": false
+    },
+    {
+      "position": 95,
+      "name": "Task list",
+      "slug": "ai-task-list",
+      "url": "https://designbookmark.com/motion#ai-task-list",
+      "tier": "free",
+      "category": "AI",
+      "has_detail_page": false
+    },
+    {
+      "position": 96,
+      "name": "Music toggle",
+      "slug": "music-toggle",
+      "url": "https://designbookmark.com/motion#music-toggle",
+      "tier": "free",
+      "category": "Inputs",
+      "has_detail_page": false
+    },
+    {
+      "position": 97,
+      "name": "Command button",
+      "slug": "command-button",
+      "url": "https://designbookmark.com/motion#command-button",
+      "tier": "free",
+      "category": "Buttons",
+      "has_detail_page": false
+    }
+  ]
+}

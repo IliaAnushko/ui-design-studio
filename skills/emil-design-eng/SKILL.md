@@ -677,7 +677,9 @@ When reviewing UI code, check for:
 | Elements all appear at once                | Add stagger delay (30-80ms between items, non-uniform; see `./references/choreograph.md`) |
 
 
-## Motion Primitives Integration
+## Motion Primitives, DesignBookmark Motion & Openverse Audio Integrations
 
-For React + Motion + Tailwind widget primitives (AnimatedBackground, TransitionPanel, MorphingPopover, SlidingNumber, Disclosure), read [references/motion-primitives.md](./references/motion-primitives.md).
+- For bundled token-calibrated React primitives (`AnimatedBackground`, `TransitionPanel`, `MorphingPopover`, `MorphingDialog`, `SlidingNumber`, `TextMorph`, `Disclosure`, `ToolbarExpandable`, `Tilt`, `SoundToggle`), read [references/motion-primitives.md](./references/motion-primitives.md) and install via `scripts/add_template.py`.
+- When the user confirms searching `designbookmark.com/motion` before Stage 3, use `scripts/designbookmark_motion.py` and read [references/designbookmark-motion.md](./references/designbookmark-motion.md).
+- When the user confirms adding UI sound effects via Openverse before Stage 3, use `scripts/openverse_audio.py` and read [references/openverse-audio.md](./references/openverse-audio.md).
 

@@ -21,6 +21,7 @@ COMPONENTS = {
     "disclosure": {"file": "disclosure.tsx", "hooks": [], "deps": ["motion", "clsx", "tailwind-merge"]},
     "toolbar-expandable": {"file": "toolbar-expandable.tsx", "hooks": ["useClickOutside.tsx"], "deps": ["motion", "clsx", "tailwind-merge", "react-use-measure"]},
     "tilt": {"file": "tilt.tsx", "hooks": [], "deps": ["motion"]},
+    "sound-toggle": {"file": "sound-toggle.tsx", "hooks": ["useSoundEffect.ts"], "deps": ["clsx", "tailwind-merge"]},
 }
 
 UTILS_TS = """import { clsx, type ClassValue } from 'clsx';

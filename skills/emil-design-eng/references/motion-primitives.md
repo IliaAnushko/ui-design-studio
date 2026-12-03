@@ -19,6 +19,7 @@ Ready-to-use `.tsx` files live inside `../templates/` with zero hardcoded `bg-wh
 | `disclosure` | `disclosure.tsx` | `motion`, `clsx`, `tailwind-merge` | — |
 | `toolbar-expandable` | `toolbar-expandable.tsx` | `motion`, `clsx`, `tailwind-merge`, `react-use-measure` | `hooks/useClickOutside.tsx` |
 | `tilt` | `tilt.tsx` | `motion` | — |
+| `sound-toggle` | `sound-toggle.tsx` | `clsx`, `tailwind-merge` | `hooks/useSoundEffect.ts` |
 
 ### Instant Installation via Bundled Script (Works Offline in Sandbox)
 
