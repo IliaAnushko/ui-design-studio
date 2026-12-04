@@ -20,7 +20,7 @@ import {
   type Variant,
   type Variants,
 } from 'motion/react';
-import { cn } from '@/lib/utils';
+import { cn } from '../../lib/utils';
 
 export type DisclosureContextType = {
   open: boolean;

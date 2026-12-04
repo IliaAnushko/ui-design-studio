@@ -25,13 +25,13 @@ Ready-to-use `.tsx` files live inside `../templates/` with zero hardcoded `bg-wh
 
 ```powershell
 # List all bundled templates and dependencies
-python "C:\Users\KK11\.gemini\config\plugins\ui-design-studio\skills\emil-design-eng\scripts\add_template.py" --list
+python "$env:USERPROFILE\.gemini\config\plugins\ui-design-studio\skills\emil-design-eng\scripts\add_template.py" --list
 
 # Install specific primitives + required hooks + src/lib/utils.ts into a React project
-python "C:\Users\KK11\.gemini\config\plugins\ui-design-studio\skills\emil-design-eng\scripts\add_template.py" --project "<project-root>" animated-background transition-panel sliding-number text-morph
+python "$env:USERPROFILE\.gemini\config\plugins\ui-design-studio\skills\emil-design-eng\scripts\add_template.py" --project "<project-root>" animated-background transition-panel sliding-number text-morph
 
-# Install all bundled templates
-python "C:\Users\KK11\.gemini\config\plugins\ui-design-studio\skills\emil-design-eng\scripts\add_template.py" --project "<project-root>" --all
+# Install all bundled templates (pass --alias "@/" if your project prefers tsconfig path aliases)
+python "$env:USERPROFILE\.gemini\config\plugins\ui-design-studio\skills\emil-design-eng\scripts\add_template.py" --project "<project-root>" --all
 ```
 
 Ensure target `package.json` includes required runtime packages (`npm install motion clsx tailwind-merge`, plus `react-use-measure` when using `sliding-number` or `toolbar-expandable`).

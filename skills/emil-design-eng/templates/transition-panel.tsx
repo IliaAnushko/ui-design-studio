@@ -7,7 +7,7 @@ import {
   type Variant,
 } from 'motion/react';
 import type { ReactNode } from 'react';
-import { cn } from '@/lib/utils';
+import { cn } from '../../lib/utils';
 
 export type TransitionPanelProps = {
   children: ReactNode[];

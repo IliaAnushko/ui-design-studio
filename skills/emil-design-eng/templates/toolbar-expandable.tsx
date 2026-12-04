@@ -2,8 +2,8 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import useMeasure from 'react-use-measure';
 import { AnimatePresence, MotionConfig, motion, type Transition } from 'motion/react';
-import useClickOutside from '@/hooks/useClickOutside';
-import { cn } from '@/lib/utils';
+import useClickOutside from '../../hooks/useClickOutside';
+import { cn } from '../../lib/utils';
 
 export type ToolbarExpandableItem = {
   id: string;

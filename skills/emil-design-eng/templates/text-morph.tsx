@@ -6,7 +6,7 @@ import {
   type Variants,
 } from 'motion/react';
 import { useId, useMemo, type CSSProperties, type ElementType } from 'react';
-import { cn } from '@/lib/utils';
+import { cn } from '../../lib/utils';
 
 export type TextMorphProps = {
   children: string;

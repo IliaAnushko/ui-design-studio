@@ -23,8 +23,8 @@ import {
   type Variant,
 } from 'motion/react';
 import { createPortal } from 'react-dom';
-import useClickOutside from '@/hooks/useClickOutside';
-import { cn } from '@/lib/utils';
+import useClickOutside from '../../hooks/useClickOutside';
+import { cn } from '../../lib/utils';
 
 export type MorphingDialogContextType = {
   isOpen: boolean;
@@ -403,6 +403,7 @@ function MorphingDialogImage({
 export type MorphingDialogCloseProps = {
   children?: ReactNode;
   className?: string;
+  ariaLabel?: string;
   variants?: {
     initial: Variant;
     animate: Variant;
@@ -426,6 +427,7 @@ function DefaultCloseIcon() {
 function MorphingDialogClose({
   children,
   className,
+  ariaLabel = 'Close dialog',
   variants,
 }: MorphingDialogCloseProps) {
   const { setIsOpen, uniqueId } = useMorphingDialog();
@@ -438,7 +440,7 @@ function MorphingDialogClose({
     <motion.button
       onClick={handleClose}
       type="button"
-      aria-label="Закрыть окно"
+      aria-label={ariaLabel}
       key={`dialog-close-${uniqueId}`}
       className={cn(
         'tactile-press absolute top-5 right-5 flex h-8 w-8 cursor-pointer items-center justify-center rounded-[var(--radius-sm)] text-[var(--color-muted-foreground)] transition-colors hover:bg-[var(--color-surface-2)] hover:text-[var(--color-foreground)]',

@@ -1,18 +1,26 @@
 'use client';
-import { useSoundEffect, useSoundSetting } from '@/hooks/useSoundEffect';
-import { cn } from '@/lib/utils';
+import { useSoundEffect, useSoundSetting } from '../../hooks/useSoundEffect';
+import { cn } from '../../lib/utils';
 
 export type SoundToggleProps = {
   className?: string;
   /** Optional local Openverse confirmation file (e.g. `/audio/click.mp3`) played when enabling sound */
   confirmSrc?: string;
   showLabel?: boolean;
+  labelOn?: string;
+  labelOff?: string;
+  ariaLabelOn?: string;
+  ariaLabelOff?: string;
 };
 
 export function SoundToggle({
   className,
   confirmSrc,
   showLabel = true,
+  labelOn = 'Sound on',
+  labelOff = 'Sound off',
+  ariaLabelOn = 'Mute UI sounds',
+  ariaLabelOff = 'Enable UI sounds',
 }: SoundToggleProps) {
   const { enabled, setEnabled } = useSoundSetting();
   const { play } = useSoundEffect(confirmSrc ?? '', { volume: 0.22 });
@@ -30,7 +38,7 @@ export function SoundToggle({
       type="button"
       onClick={handleToggle}
       aria-pressed={enabled}
-      aria-label={enabled ? 'Выключить звуки интерфейса' : 'Включить звуки интерфейса'}
+      aria-label={enabled ? ariaLabelOn : ariaLabelOff}
       className={cn(
         'tactile-press inline-flex cursor-pointer items-center gap-2 rounded-[var(--radius-sm)] border px-2.5 py-1.5 text-xs font-medium transition-colors',
         enabled
@@ -70,7 +78,7 @@ export function SoundToggle({
           />
         </svg>
       )}
-      {showLabel && <span>{enabled ? 'Звук вкл' : 'Звук выкл'}</span>}
+      {showLabel && <span>{enabled ? labelOn : labelOff}</span>}
     </button>
   );
 }

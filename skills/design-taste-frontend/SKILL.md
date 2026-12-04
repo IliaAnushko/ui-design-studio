@@ -56,7 +56,7 @@ Unless the user explicitly specifies a different stack, adhere to these structur
   * Contain page layouts using `max-w-[1400px] mx-auto` or `max-w-7xl`.
   * **Viewport Stability [CRITICAL]:** NEVER use `h-screen` for full-height Hero sections. Choose `min-h-[100svh]` for a stable smallest viewport or `100dvh` when tracking browser chrome is intended; test address-bar/keyboard changes because dvh can resize while scrolling.
   * **Grid over Flex-Math:** NEVER use complex flexbox percentage math (`w-[calc(33%-1rem)]`). ALWAYS use CSS Grid (`grid grid-cols-1 md:grid-cols-3 gap-6`) for reliable structures.
-* **Icons:** You MUST use exactly `@phosphor-icons/react` or `@radix-ui/react-icons` as the import paths (check installed version). Use each installed icon library’s supported weight/stroke API; Radix icons and Phosphor do not share a universal strokeWidth contract.
+* **Icons:** Prefer clean inline `<svg>` primitives or the project's installed icon package (`lucide-react`, `@phosphor-icons/react`, or `@radix-ui/react-icons` — check `package.json` first). Use each installed icon library’s supported weight/stroke API; do not assume a universal `strokeWidth` contract across libraries.
 
 
 ## 3. DESIGN ENGINEERING DIRECTIVES (Bias Correction)

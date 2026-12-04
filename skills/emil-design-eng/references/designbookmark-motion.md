@@ -8,14 +8,14 @@ Offline-indexed catalog of 97 animated UI micro-widgets (`74` free, `23` Pro) pl
 2. **Search Locally First (Works Offline Inside Sandbox):**
    ```powershell
    # Search by keyword (prioritizes FREE widgets with dedicated detail pages)
-   python "C:\Users\KK11\.gemini\config\plugins\ui-design-studio\skills\emil-design-eng\scripts\designbookmark_motion.py" search "copy button" --free-only
+   python "$env:USERPROFILE\.gemini\config\plugins\ui-design-studio\skills\emil-design-eng\scripts\designbookmark_motion.py" search "copy button" --free-only
 
    # Browse by category: Buttons | Inputs | Navigation | Cards | AI | Text
-   python "C:\Users\KK11\.gemini\config\plugins\ui-design-studio\skills\emil-design-eng\scripts\designbookmark_motion.py" list --category Inputs --free-only
+   python "$env:USERPROFILE\.gemini\config\plugins\ui-design-studio\skills\emil-design-eng\scripts\designbookmark_motion.py" list --category Inputs --free-only
    ```
 3. **Fetch Public Widget Implementation (Free Detail Pages Only):**
    ```powershell
-   python "C:\Users\KK11\.gemini\config\plugins\ui-design-studio\skills\emil-design-eng\scripts\designbookmark_motion.py" fetch copy-button
+   python "$env:USERPROFILE\.gemini\config\plugins\ui-design-studio\skills\emil-design-eng\scripts\designbookmark_motion.py" fetch copy-button
    ```
    - Never attempt to bypass `PRO` paywalls (`tier: "pro"` items are inspiration/concept only).
    - Items without dedicated `/motion/<slug>` pages (`has_detail_page: false`) expose concept references via `/motion#<slug>`.

@@ -33,11 +33,18 @@ export function cn(...inputs: ClassValue[]) {
 """
 
 
-def copy_if_needed(src: Path, dst: Path, force: bool) -> str:
+def copy_if_needed(src: Path, dst: Path, force: bool, alias: str | None = None) -> str:
     dst.parent.mkdir(parents=True, exist_ok=True)
     if dst.exists() and not force:
         return f"skipped (exists): {dst}"
-    shutil.copy2(src, dst)
+    if alias and src.suffix in {".ts", ".tsx"}:
+        prefix = alias if alias.endswith("/") else f"{alias}/"
+        content = src.read_text(encoding="utf-8")
+        content = content.replace("from '../../lib/", f"from '{prefix}lib/")
+        content = content.replace("from '../../hooks/", f"from '{prefix}hooks/")
+        dst.write_text(content, encoding="utf-8")
+    else:
+        shutil.copy2(src, dst)
     return f"copied: {dst}"
 
 
@@ -50,6 +57,10 @@ def main() -> int:
     parser.add_argument("--all", action="store_true", help="Install all available templates")
     parser.add_argument("--list", action="store_true", help="List available local templates")
     parser.add_argument("--force", action="store_true", help="Overwrite existing destination files")
+    parser.add_argument(
+        "--alias",
+        help="Optional import alias prefix (e.g. '@/' or '~/') to rewrite relative '../../' imports",
+    )
     args = parser.parse_args()
 
     if args.list:
@@ -81,7 +92,7 @@ def main() -> int:
     for name in selected:
         meta = COMPONENTS[name]
         src_file = TEMPLATES_DIR / meta["file"]
-        print(copy_if_needed(src_file, components_dst / meta["file"], args.force))
+        print(copy_if_needed(src_file, components_dst / meta["file"], args.force, args.alias))
         needed_hooks.update(meta["hooks"])
         needed_deps.update(meta["deps"])
 

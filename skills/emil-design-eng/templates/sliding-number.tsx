@@ -7,7 +7,7 @@ import {
   type MotionValue,
 } from 'motion/react';
 import useMeasure from 'react-use-measure';
-import { cn } from '@/lib/utils';
+import { cn } from '../../lib/utils';
 
 const TRANSITION = {
   type: 'spring' as const,
